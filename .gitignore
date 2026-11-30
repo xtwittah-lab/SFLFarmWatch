@@ -1,0 +1,22 @@
+# build output
+build/
+.gradle/
+*.apk
+*.aab
+# local machine config
+local.properties
+.idea/
+*.iml
+.DS_Store
+# NEVER commit signing keys or secrets
+*.jks
+*.keystore
+*.p12
+keystore.properties
+.env
+*.key
+google-services.json
+# personal / game files
+*.wfs
+!sample/SFLFarmSample.wfs
+farm_live*.json
